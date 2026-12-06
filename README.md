@@ -24,6 +24,6 @@ pip install streamlit ollama
 Run the app:
 streamlit run app.py
 
-4. `Ctrl + S` se save kar de.
+4. `Ctrl + S` to save.
 
 Made by Sanjesh Jena
